@@ -62,7 +62,7 @@ export async function POST(request: Request) {
       return NextResponse.json(
         {
           error:
-            "Account not found in Demo Mode. Try student@edupathbengaluru.in, admin@edupathbengaluru.in, or register a new student account.",
+            "Account not found in Demo Mode. Try student@priorityacadamybengaluru.in, admin@priorityacadamybengaluru.in, or register a new student account.",
         },
         { status: 401 }
       );

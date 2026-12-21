@@ -4,7 +4,7 @@ import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import type { Profile, UserRole } from "@/types/database";
 
-export const DEMO_SESSION_COOKIE = "edupath_demo_session";
+export const DEMO_SESSION_COOKIE = "priorityacadamy_demo_session";
 
 export interface AuthSession {
   userId: string;

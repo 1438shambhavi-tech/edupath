@@ -9,8 +9,8 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: {
     default:
-      "EduPath Bengaluru | Engineering College Admission Platform",
-    template: "%s | EduPath Bengaluru",
+      "Priority Acadamy | Engineering College Admission Platform",
+    template: "%s | Priority Acadamy",
   },
   description:
     "Discover top engineering colleges in Bengaluru, compare B.E./B.Tech courses and indicative annual fees, and submit transparent admission enquiries across India.",

@@ -278,7 +278,7 @@ export default async function HomePage() {
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-5 space-y-5">
               <p className="text-xs font-bold uppercase tracking-widest text-[#fb7185]">
-                Why EduPath Bengaluru
+                Why Priority Acadamy
               </p>
               <h2 className="font-display text-2xl font-bold sm:text-3xl">
                 Straightforward Advice for Students &amp; Parents

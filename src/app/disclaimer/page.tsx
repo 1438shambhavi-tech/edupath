@@ -20,7 +20,7 @@ export default function DisclaimerPage() {
             Engineering admissions in Bengaluru colleges are strictly subject to
             institutional eligibility criteria (including minimum PCM marks),
             AICTE/VTU/University regulations, and official seat availability.
-            EduPath Bengaluru makes no promise or guarantee of admission in any
+            Priority Acadamy makes no promise or guarantee of admission in any
             institution.
           </p>
           <h2 className="text-base font-bold text-[#18181b]">

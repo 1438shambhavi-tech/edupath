@@ -75,7 +75,7 @@ export default async function AdminDashboardPage() {
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
         <div>
           <h1 className="text-2xl font-extrabold text-[#18181b] sm:text-3xl">
-            EduPath Bengaluru — Admin Analytics
+            Priority Acadamy — Admin Analytics
           </h1>
           <p className="text-sm text-stone-600">
             Signed in as {session.profile.full_name}. Manage colleges, tuition

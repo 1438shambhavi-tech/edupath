@@ -3,7 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy policy and student data protection practices at EduPath Bengaluru.",
+  description: "Privacy policy and student data protection practices at Priority Acadamy.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -13,7 +13,7 @@ export default function PrivacyPolicyPage() {
       <Card>
         <CardContent className="p-6 space-y-4 text-sm leading-relaxed text-stone-700">
           <p>
-            EduPath Bengaluru respects the privacy of students, parents, and
+            Priority Acadamy respects the privacy of students, parents, and
             visitors. We collect personal and academic information—such as your
             name, phone number, email address, state, city, and Class 12 / 2nd
             PUC marks—only when voluntarily submitted through registration or
@@ -40,7 +40,7 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p>
             Students may update their profile details at any time or write to{" "}
-            <strong>admissions@edupathbengaluru.in</strong> to request enquiry
+            <strong>admissions@priorityacadamybengaluru.in</strong> to request enquiry
             or account deletion.
           </p>
         </CardContent>

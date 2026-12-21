@@ -3,7 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 
 export const metadata: Metadata = {
   title: "Terms and Conditions",
-  description: "Terms of use for the EduPath Bengaluru engineering admission platform.",
+  description: "Terms of use for the Priority Acadamy engineering admission platform.",
 };
 
 export default function TermsPage() {
@@ -15,14 +15,14 @@ export default function TermsPage() {
       <Card>
         <CardContent className="p-6 space-y-4 text-sm leading-relaxed text-stone-700">
           <p>
-            By accessing EduPath Bengaluru, you agree to use this platform for
+            By accessing Priority Acadamy, you agree to use this platform for
             legitimate educational research and admission enquiry purposes.
           </p>
           <h2 className="text-base font-bold text-[#18181b]">
             1. Advisory Nature of Platform
           </h2>
           <p>
-            EduPath Bengaluru provides informational guidance on engineering
+            Priority Acadamy provides informational guidance on engineering
             admissions. Final admission decisions, fee structures, and seat
             allotments rest solely with the respective universities or colleges.
           </p>

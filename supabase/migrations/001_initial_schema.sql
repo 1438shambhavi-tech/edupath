@@ -1,4 +1,4 @@
--- EduPath Bengaluru - Initial PostgreSQL Schema for Supabase
+-- Priority Acadamy - Initial PostgreSQL Schema for Supabase
 -- Includes all 11 core tables + site_content, indexes, triggers, and Row Level Security (RLS)
 
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";

@@ -57,7 +57,7 @@ export default function LoginPage() {
           <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-[#18181b] text-white">
             <GraduationCap className="h-6 w-6" />
           </div>
-          <CardTitle className="text-2xl">Sign In to EduPath Bengaluru</CardTitle>
+          <CardTitle className="text-2xl">Sign In to Priority Acadamy</CardTitle>
           <p className="text-xs text-stone-600">
             Access your Student Dashboard, saved colleges, and admission
             enquiry tracker.
@@ -143,7 +143,7 @@ export default function LoginPage() {
           </div>
 
           <p className="text-center text-xs text-stone-600">
-            New to EduPath Bengaluru?{" "}
+            New to Priority Acadamy?{" "}
             <Link
               href="/register"
               className="font-semibold text-[#be123c] hover:underline"

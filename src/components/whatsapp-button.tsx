@@ -4,7 +4,7 @@ import { getWhatsAppUrl } from "@/lib/utils";
 
 export function WhatsAppButton() {
   const url = getWhatsAppUrl(
-    "Hello EduPath Bengaluru Team, I need guidance for B.E./B.Tech engineering admissions in Bengaluru."
+    "Hello Priority Acadamy Team, I need guidance for B.E./B.Tech engineering admissions in Bengaluru."
   );
 
   return (
@@ -13,7 +13,7 @@ export function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       title="Chat on WhatsApp"
-      aria-label="Chat on WhatsApp with EduPath Bengaluru Counsellor"
+      aria-label="Chat on WhatsApp with Priority Acadamy Counsellor"
       className="fixed bottom-5 right-5 z-40 flex h-13 w-13 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-105 hover:bg-[#1ebe5a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#be123c] focus-visible:ring-offset-2"
     >
       <svg

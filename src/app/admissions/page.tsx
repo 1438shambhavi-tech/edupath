@@ -35,7 +35,7 @@ export default async function AdmissionsPage() {
   );
 
   const waUrl = getWhatsAppUrl(
-    "Hello EduPath Bengaluru, I would like assistance regarding B.E./B.Tech engineering admissions in Bengaluru."
+    "Hello Priority Acadamy, I would like assistance regarding B.E./B.Tech engineering admissions in Bengaluru."
   );
 
   return (

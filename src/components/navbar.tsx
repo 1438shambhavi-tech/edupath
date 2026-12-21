@@ -68,7 +68,7 @@ export function Navbar({ sessionUser }: NavbarProps) {
           </div>
           <div className="leading-tight">
             <span className="font-display block text-lg font-bold tracking-tight text-[#18181b]">
-              EduPath <span className="text-[#be123c]">Bengaluru</span>
+              Priority Acadamy
             </span>
           </div>
         </Link>

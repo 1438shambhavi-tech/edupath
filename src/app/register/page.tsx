@@ -72,7 +72,7 @@ export default function RegisterPage() {
       <Card className="border-stone-200 shadow-lg">
         <CardHeader className="border-b border-stone-100 bg-stone-50/70 rounded-t-2xl">
           <CardTitle className="text-2xl">
-            Student Registration — EduPath Bengaluru
+            Student Registration — Priority Acadamy
           </CardTitle>
           <p className="text-sm text-stone-600">
             Create your account to shortlist Bengaluru engineering colleges, save

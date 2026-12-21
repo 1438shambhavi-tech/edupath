@@ -1,4 +1,4 @@
--- EduPath Bengaluru - Sample Seed Data
+-- Priority Acadamy - Sample Seed Data
 -- Note: Marked explicitly as sample/demonstration data until official college datasets are synced.
 
 INSERT INTO public.branches (code, name, slug, short_description, career_prospects, duration_years, icon_name, is_popular)
@@ -15,15 +15,15 @@ ON CONFLICT (code) DO NOTHING;
 
 INSERT INTO public.counsellors (full_name, email, phone, specialization, is_active)
 VALUES
-  ('Ananya Deshmukh', 'ananya.d@edupathbengaluru.in', '+91-80-4120-1101', 'Eligibility & Document Verification', true),
-  ('Karthik Narayan', 'karthik.n@edupathbengaluru.in', '+91-80-4120-1102', 'Direct Admissions & Out-of-State Admissions', true),
-  ('Meera Krishnan', 'meera.k@edupathbengaluru.in', '+91-80-4120-1103', 'CSE / AI-ML / Data Science Branch Advisory', true)
+  ('Ananya Deshmukh', 'ananya.d@priorityacadamybengaluru.in', '+91-80-4120-1101', 'Eligibility & Document Verification', true),
+  ('Karthik Narayan', 'karthik.n@priorityacadamybengaluru.in', '+91-80-4120-1102', 'Direct Admissions & Out-of-State Admissions', true),
+  ('Meera Krishnan', 'meera.k@priorityacadamybengaluru.in', '+91-80-4120-1103', 'CSE / AI-ML / Data Science Branch Advisory', true)
 ON CONFLICT DO NOTHING;
 
 INSERT INTO public.testimonials (student_name, college_name, branch_name, admission_pathway, batch_year, quote, rating, is_demo, is_published)
 VALUES
-  ('Aarav Sharma (Demo)', 'Bengaluru Institute of Technology', 'Computer Science Engineering', 'Direct Admission', '2025 Batch', 'Coming from Jaipur after Class 12 CBSE, my parents and I were unsure about Bengaluru admission timelines. EduPath helped us compare branch-wise fees and submit a direct enquiry cleanly.', 5, true, true),
-  ('Sneha Gowda (Demo)', 'Mysuru Road Engineering College', 'Artificial Intelligence and Machine Learning', 'Direct Admission', '2025 Batch', 'EduPath helped us verify PCM eligibility, understand branch-wise annual tuition ranges, and prepare all documents on time.', 5, true, true),
+  ('Aarav Sharma (Demo)', 'Bengaluru Institute of Technology', 'Computer Science Engineering', 'Direct Admission', '2025 Batch', 'Coming from Jaipur after Class 12 CBSE, my parents and I were unsure about Bengaluru admission timelines. Priority Acadamy helped us compare branch-wise fees and submit a direct enquiry cleanly.', 5, true, true),
+  ('Sneha Gowda (Demo)', 'Mysuru Road Engineering College', 'Artificial Intelligence and Machine Learning', 'Direct Admission', '2025 Batch', 'Priority Acadamy helped us verify PCM eligibility, understand branch-wise annual tuition ranges, and prepare all documents on time.', 5, true, true),
   ('Rohan Kulkarni (Demo)', 'Basavanagudi Engineering Campus', 'Electronics and Communication Engineering', 'Direct Admission', '2024 Batch', 'Having transparent fee breakdowns and hostel details for outstation students saved us weeks of calls and campus visits.', 5, true, true)
 ON CONFLICT DO NOTHING;
 

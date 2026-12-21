@@ -45,7 +45,7 @@ export interface DemoDatabase {
 const STORE_VERSION = 8;
 const STORE_FILE = path.join(
   os.tmpdir(),
-  `edupath-bengaluru-demo-store-v${STORE_VERSION}.json`
+  `priorityacadamy-bengaluru-demo-store-v${STORE_VERSION}.json`
 );
 
 function createInitialStore(): DemoDatabase {
@@ -65,14 +65,14 @@ function createInitialStore(): DemoDatabase {
 }
 
 declare global {
-  var __edupathDemoStore: DemoDatabase | undefined;
-  var __edupathDemoStoreVersion: number | undefined;
+  var __priorityacadamyDemoStore: DemoDatabase | undefined;
+  var __priorityacadamyDemoStoreVersion: number | undefined;
 }
 
 export function getDemoStore(): DemoDatabase {
   if (
-    !globalThis.__edupathDemoStore ||
-    globalThis.__edupathDemoStoreVersion !== STORE_VERSION
+    !globalThis.__priorityacadamyDemoStore ||
+    globalThis.__priorityacadamyDemoStoreVersion !== STORE_VERSION
   ) {
     try {
       if (fs.existsSync(STORE_FILE)) {
@@ -83,26 +83,26 @@ export function getDemoStore(): DemoDatabase {
           Array.isArray(parsed.colleges) &&
           parsed.colleges.length >= SEED_COLLEGES.length
         ) {
-          globalThis.__edupathDemoStore = parsed;
-          globalThis.__edupathDemoStoreVersion = STORE_VERSION;
-          return globalThis.__edupathDemoStore;
+          globalThis.__priorityacadamyDemoStore = parsed;
+          globalThis.__priorityacadamyDemoStoreVersion = STORE_VERSION;
+          return globalThis.__priorityacadamyDemoStore;
         }
       }
     } catch {
       // Fallback to fresh seed store
     }
-    globalThis.__edupathDemoStore = createInitialStore();
-    globalThis.__edupathDemoStoreVersion = STORE_VERSION;
+    globalThis.__priorityacadamyDemoStore = createInitialStore();
+    globalThis.__priorityacadamyDemoStoreVersion = STORE_VERSION;
   }
-  return globalThis.__edupathDemoStore;
+  return globalThis.__priorityacadamyDemoStore;
 }
 
 export function persistDemoStore(): void {
-  if (!globalThis.__edupathDemoStore) return;
+  if (!globalThis.__priorityacadamyDemoStore) return;
   try {
     fs.writeFileSync(
       STORE_FILE,
-      JSON.stringify(globalThis.__edupathDemoStore),
+      JSON.stringify(globalThis.__priorityacadamyDemoStore),
       "utf8"
     );
   } catch {

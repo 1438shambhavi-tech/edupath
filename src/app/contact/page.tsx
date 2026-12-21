@@ -9,7 +9,7 @@ import { getWhatsAppUrl } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Contact Us & Admission Helpdesk",
   description:
-    "Reach EduPath Bengaluru admission counsellors via enquiry form, phone, email, or WhatsApp for engineering admission guidance.",
+    "Reach Priority Acadamy admission counsellors via enquiry form, phone, email, or WhatsApp for engineering admission guidance.",
 };
 
 export default async function ContactPage() {
@@ -19,14 +19,14 @@ export default async function ContactPage() {
   ]);
 
   const waUrl = getWhatsAppUrl(
-    "Hello EduPath Bengaluru, I would like to speak with an engineering admission counsellor."
+    "Hello Priority Acadamy, I would like to speak with an engineering admission counsellor."
   );
 
   return (
     <div className="mx-auto w-full max-w-7xl px-6 py-10 sm:px-8 lg:px-12 space-y-10">
       <div className="space-y-2">
         <h1 className="font-display text-3xl font-extrabold tracking-tight text-[#18181b] sm:text-4xl">
-          Contact EduPath Bengaluru
+          Contact Priority Acadamy
         </h1>
         <p className="max-w-2xl text-sm text-stone-600 sm:text-base">
           Have questions about 12th PCM eligibility, hostel availability, or
@@ -60,7 +60,7 @@ export default async function ContactPage() {
                 <div>
                   <p className="font-bold text-[#18181b]">Email</p>
                   <p className="text-stone-600">
-                    admissions@edupathbengaluru.in
+                    admissions@priorityacadamybengaluru.in
                   </p>
                 </div>
               </div>

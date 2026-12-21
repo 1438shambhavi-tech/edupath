@@ -199,7 +199,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Direct Namma Metro Purple Line access plus college shuttle routes across Bengaluru.",
     contact_phone: "+91-80-6717-8000",
-    contact_email: "admissions@edupath-sample.in",
+    contact_email: "admissions@priorityacadamy-sample.in",
     website_url: "https://rvce.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -244,7 +244,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Well-connected via Lalbagh & National College Metro stations and BMTC hubs.",
     contact_phone: "+91-80-2662-2130",
-    contact_email: "admissions@edupath-sample.in",
+    contact_email: "admissions@priorityacadamy-sample.in",
     website_url: "https://bmsce.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -289,7 +289,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Close to Sandal Soap Factory & Yeshwanthpur Metro stations.",
     contact_phone: "+91-80-2360-0822",
-    contact_email: "admissions@edupath-sample.in",
+    contact_email: "admissions@priorityacadamy-sample.in",
     website_url: "https://msrit.edu",
     management_quota_available: true,
     data_status: "sample",
@@ -334,7 +334,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Extensive college bus network across South, East, and Central Bengaluru.",
     contact_phone: "+91-80-2672-1983",
-    contact_email: "admissions@edupath-sample.in",
+    contact_email: "admissions@priorityacadamy-sample.in",
     website_url: "https://pes.edu",
     management_quota_available: true,
     data_status: "sample",
@@ -379,7 +379,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Near Yelachenahalli Metro station with frequent BMTC feeder buses.",
     contact_phone: "+91-80-4216-1750",
-    contact_email: "admissions@edupath-sample.in",
+    contact_email: "admissions@priorityacadamy-sample.in",
     website_url: "https://dsce.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -424,7 +424,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Central transit hub with Metro Green Line access within 5 minutes.",
     contact_phone: "+91-80-2661-5865",
-    contact_email: "admissions@edupath-sample.in",
+    contact_email: "admissions@priorityacadamy-sample.in",
     website_url: "https://bit-bangalore.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -469,7 +469,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College bus fleet covering Yelahanka, Hebbal, Malleshwaram, and KR Puram.",
     contact_phone: "+91-80-2216-7800",
-    contact_email: "admissions@edupath-sample.in",
+    contact_email: "admissions@priorityacadamy-sample.in",
     website_url: "https://nmit.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -514,7 +514,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Located right on Outer Ring Road with direct BMTC Volvo & college buses.",
     contact_phone: "+91-80-6629-7777",
-    contact_email: "admissions@edupath-sample.in",
+    contact_email: "admissions@priorityacadamy-sample.in",
     website_url: "https://newhorizoncollegeofengineering.in",
     management_quota_available: true,
     data_status: "sample",
@@ -559,7 +559,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Dedicated fleet operating across North, West, and Central Bengaluru.",
     contact_phone: "+91-80-2952-1171",
-    contact_email: "admissions@edupath-sample.in",
+    contact_email: "admissions@priorityacadamy-sample.in",
     website_url: "https://bmsit.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -604,7 +604,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College buses from Hebbal, Majestic, Jayanagar, Indiranagar, and KR Puram.",
     contact_phone: "+91-80-2846-7248",
-    contact_email: "admissions@edupath-sample.in",
+    contact_email: "admissions@priorityacadamy-sample.in",
     website_url: "https://sirmvit.edu",
     management_quota_available: true,
     data_status: "sample",
@@ -649,7 +649,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College bus routes and proximity to Rajarajeshwari Nagar Metro station.",
     contact_phone: "+91-80-2861-1880",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://rnsit.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -694,7 +694,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Walking distance to Banashankari TTMC and Metro Green Line.",
     contact_phone: "+91-80-2671-1781",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://bnmit.org",
     management_quota_available: true,
     data_status: "sample",
@@ -739,7 +739,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Short walk to Kundalahalli Metro station and ITPL bus routes.",
     contact_phone: "+91-80-2852-4466",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://cmrit.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -784,7 +784,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Close to Kadugodi Metro station and Whitefield BMTC routes.",
     contact_phone: "+91-80-4299-1000",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://mvjce.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -829,7 +829,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Connected via Kengeri Metro station and BMTC feeder buses.",
     contact_phone: "+91-80-2861-2565",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://jssateb.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -874,7 +874,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College buses connecting South Bengaluru and Metro Green Line.",
     contact_phone: "+91-80-2843-2777",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://dsatm.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -919,7 +919,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Dedicated fleet of university buses across Bengaluru and Airport Road.",
     contact_phone: "+91-80-4696-6966",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://reva.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -964,7 +964,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Accessible via Challaghatta / Kengeri Metro stations and Mysore Road buses.",
     contact_phone: "+91-80-4012-9800",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://christuniversity.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1009,7 +1009,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Near KR Puram Metro & railway hub with regular BMTC connectivity.",
     contact_phone: "+91-80-2561-8798",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://cambridge.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1054,7 +1054,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College shuttle buses to Nagasandra Metro station and major city hubs.",
     contact_phone: "+91-80-2255-5555",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://acharya.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1099,7 +1099,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Connected via Hosur Road Elevated Expressway, BMTC buses, and Metro Yellow Line.",
     contact_phone: "+91-80-6618-6610",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://pes.edu",
     management_quota_available: true,
     data_status: "sample",
@@ -1144,7 +1144,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Near Konanakunte Cross Metro station and Bannerghatta Road BMTC routes.",
     contact_phone: "+91-80-3509-5100",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://rvitm.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1189,7 +1189,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Close to RR Nagar Metro station and Mysuru Road BMTC corridor.",
     contact_phone: "+91-80-2860-3158",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://gat.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1234,7 +1234,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College bus fleet and feeder buses to Kengeri Metro station.",
     contact_phone: "+91-80-2861-2445",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://sjbit.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1279,7 +1279,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Direct Outer Ring Road BMTC buses and proximity to Jnana Bharathi Metro.",
     contact_phone: "+91-80-2321-1505",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://drait.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1324,7 +1324,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Short commute from Nagasandra & Dasarahalli Metro stations.",
     contact_phone: "+91-80-2837-2800",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://sapthagiri.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1369,7 +1369,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Located right on Hosur Road with Metro Yellow Line and BMTC access.",
     contact_phone: "+91-80-3021-9601",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://theoxford.edu",
     management_quota_available: true,
     data_status: "sample",
@@ -1414,7 +1414,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College bus fleet and frequent Bannerghatta Road BMTC services.",
     contact_phone: "+91-80-2782-8656",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://amceducation.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1459,7 +1459,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College shuttle buses from Challaghatta & Kengeri Metro stations.",
     contact_phone: "+91-80-2843-7028",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://dbit.co.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1504,7 +1504,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College buses operating from KR Puram, Indiranagar, and Whitefield.",
     contact_phone: "+91-80-2847-2999",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://eastpoint.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1549,7 +1549,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Steps from Vajarahalli & Thalaghattapura Metro Green Line stations.",
     contact_phone: "+91-80-2843-5722",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://ksit.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1594,7 +1594,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Close to Hebbal Flyover BMTC hub and Manyata Tech Park corridor.",
     contact_phone: "+91-80-2363-1298",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://atria.edu",
     management_quota_available: true,
     data_status: "sample",
@@ -1639,7 +1639,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "University bus fleet operating across Bengaluru city routes.",
     contact_phone: "+91-80-2309-3500",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://presidencyuniversity.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1684,7 +1684,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Walking distance to Peenya Industry Metro station on Green Line.",
     contact_phone: "+91-80-4536-6666",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://msruas.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1729,7 +1729,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "University buses connecting South Bengaluru and Metro Green Line.",
     contact_phone: "+91-80-2757-7200",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://set.jainuniversity.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1774,7 +1774,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "University shuttle buses from Electronic City, Silk Board, and Koramangala.",
     contact_phone: "+91-80-4619-9000",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://alliance.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1819,7 +1819,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "University buses connecting South & Central Bengaluru and Metro stations.",
     contact_phone: "+91-80-4909-2900",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://dsu.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1864,7 +1864,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "5-minute walk to Mahalakshmi Metro station on Green Line.",
     contact_phone: "+91-80-2319-8444",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://bgscet.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1909,7 +1909,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Near Silk Institute Metro terminal and college shuttle buses.",
     contact_phone: "+91-80-2843-5052",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://jyothyit.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -1954,7 +1954,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Close to Hoodi & Seetharampalya Metro stations on Purple Line.",
     contact_phone: "+91-80-4222-9748",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://gopalancolleges.com/gcem",
     management_quota_available: true,
     data_status: "sample",
@@ -1999,7 +1999,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College bus routes from Yelahanka, Hebbal, Malleshwaram, and Majestic.",
     contact_phone: "+91-80-2846-8196",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://saividya.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2044,7 +2044,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Close to Challaghatta Metro terminal and Mysuru Road BMTC buses.",
     contact_phone: "+91-80-2843-7124",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://rrce.org",
     management_quota_available: true,
     data_status: "sample",
@@ -2089,7 +2089,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Accessible via Thalaghattapura & Silk Institute Metro stations.",
     contact_phone: "+91-80-2842-5012",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://kssem.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2134,7 +2134,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Regular BMTC and college shuttle services from KR Puram.",
     contact_phone: "+91-80-2561-3741",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://seaedu.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2179,7 +2179,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Frequent Bannerghatta Road BMTC buses and college shuttles.",
     contact_phone: "+91-80-4025-0555",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://tjohncollege.com",
     management_quota_available: true,
     data_status: "sample",
@@ -2224,7 +2224,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Walkable from Doddakallasandra Metro station on Green Line.",
     contact_phone: "+91-80-2256-0313",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://cityengineeringcollege.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2269,7 +2269,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College buses operating from Silk Institute Metro & South Bengaluru.",
     contact_phone: "+91-80-2843-2106",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://apsce.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2314,7 +2314,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Close to Yelahanka, Kogilu Cross & Airport Road BMTC routes.",
     contact_phone: "+91-80-2847-8388",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://brindavancollege.com",
     management_quota_available: true,
     data_status: "sample",
@@ -2359,7 +2359,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Connected to Vidyaranyapura, Yelahanka, and Jalahalli BMTC hubs.",
     contact_phone: "+91-80-2364-3618",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://sambhramit.com",
     management_quota_available: true,
     data_status: "sample",
@@ -2404,7 +2404,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College buses connecting Nagasandra Metro and Yeshwanthpur.",
     contact_phone: "+91-80-2372-1477",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://skit.org.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2449,7 +2449,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Central BMTC connectivity across Koramangala, Indiranagar & BTM.",
     contact_phone: "+91-80-2552-9874",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://vemanait.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2494,7 +2494,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College bus fleet operating across North Bengaluru, Hebbal & Yelahanka.",
     contact_phone: "+91-80-6746-2700",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://ncet.co.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2539,7 +2539,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "University buses connecting Yelahanka, Hebbal, and Central Bengaluru.",
     contact_phone: "+91-80-2809-8000",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://gitam.edu/bengaluru",
     management_quota_available: true,
     data_status: "sample",
@@ -2584,7 +2584,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College buses and frequent BMTC connectivity along Magadi Road.",
     contact_phone: "+91-80-2328-6732",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://ewit.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2629,7 +2629,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Short commute to Nagasandra Metro and Yeshwanthpur.",
     contact_phone: "+91-80-2839-1555",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://rrit.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2674,7 +2674,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Quick access to Bellary Road (NH-44) and Hebbal BMTC terminal.",
     contact_phone: "+91-80-2333-4101",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://impact.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2719,7 +2719,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College shuttle buses operating from Kengeri and Mysuru Road.",
     contact_phone: "+91-80-2843-7696",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://vitb.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2764,7 +2764,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "College bus fleet covering Yelahanka, Hebbal, KR Puram, and Majestic.",
     contact_phone: "+91-80-2846-7799",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://svcengg.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2809,7 +2809,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Well-served by Hebbal & R.T. Nagar BMTC routes.",
     contact_phone: "+91-80-2333-7261",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://rgit.ac.in",
     management_quota_available: true,
     data_status: "sample",
@@ -2854,7 +2854,7 @@ export const SEED_COLLEGES: College[] = [
     transport_details:
       "Located on Outer Ring Road at Nagawara Junction with frequent BMTC Volvo buses.",
     contact_phone: "+91-80-2544-1722",
-    contact_email: "admissions@edupathbengaluru.in",
+    contact_email: "admissions@priorityacadamybengaluru.in",
     website_url: "https://hkbk.edu.in",
     management_quota_available: true,
     data_status: "sample",
@@ -3046,7 +3046,7 @@ export const SEED_COUNSELLORS: Counsellor[] = [
     id: "cns-1",
     profile_id: null,
     full_name: "Ananya Deshmukh",
-    email: "ananya.d@edupathbengaluru.in",
+    email: "ananya.d@priorityacadamybengaluru.in",
     phone: "+91-80-4120-1101",
     specialization: "Eligibility & Document Verification",
     is_active: true,
@@ -3056,7 +3056,7 @@ export const SEED_COUNSELLORS: Counsellor[] = [
     id: "cns-2",
     profile_id: null,
     full_name: "Karthik Narayan",
-    email: "karthik.n@edupathbengaluru.in",
+    email: "karthik.n@priorityacadamybengaluru.in",
     phone: "+91-80-4120-1102",
     specialization: "Direct Admissions & Pan-India Student Support",
     is_active: true,
@@ -3066,7 +3066,7 @@ export const SEED_COUNSELLORS: Counsellor[] = [
     id: "cns-3",
     profile_id: null,
     full_name: "Meera Krishnan",
-    email: "meera.k@edupathbengaluru.in",
+    email: "meera.k@priorityacadamybengaluru.in",
     phone: "+91-80-4120-1103",
     specialization: "CSE, AI-ML & Data Science Branch Advisory",
     is_active: true,
@@ -3083,7 +3083,7 @@ export const SEED_TESTIMONIALS: Testimonial[] = [
     admission_pathway: "Management Quota",
     batch_year: "2025 Batch",
     quote:
-      "Moving from Jaipur after Class 12 CBSE, my parents needed clear branch-wise fee comparisons and hostel info. EduPath's guidance kept every step transparent.",
+      "Moving from Jaipur after Class 12 CBSE, my parents needed clear branch-wise fee comparisons and hostel info. Priority Acadamy's guidance kept every step transparent.",
     rating: 5,
     is_demo: true,
     is_published: true,
@@ -3097,7 +3097,7 @@ export const SEED_TESTIMONIALS: Testimonial[] = [
     admission_pathway: "Management Quota",
     batch_year: "2025 Batch",
     quote:
-      "EduPath helped us verify PCM eligibility, understand branch-wise annual tuition ranges, and prepare all documents on time.",
+      "Priority Acadamy helped us verify PCM eligibility, understand branch-wise annual tuition ranges, and prepare all documents on time.",
     rating: 5,
     is_demo: true,
     is_published: true,
@@ -3123,7 +3123,7 @@ export const SEED_DEMO_PROFILES: Profile[] = [
   {
     id: "demo-student-1",
     full_name: "Aditi Verma (Demo Student)",
-    email: "student@edupathbengaluru.in",
+    email: "student@priorityacadamybengaluru.in",
     phone: "+91-98450-12345",
     state: "Maharashtra",
     city: "Pune",
@@ -3139,7 +3139,7 @@ export const SEED_DEMO_PROFILES: Profile[] = [
   {
     id: "demo-admin-1",
     full_name: "Vikram Rao (Admin)",
-    email: "admin@edupathbengaluru.in",
+    email: "admin@priorityacadamybengaluru.in",
     phone: "+91-80-4120-1000",
     state: "Karnataka",
     city: "Bengaluru",
@@ -3161,7 +3161,7 @@ export const SEED_ENQUIRIES: AdmissionEnquiry[] = [
     student_profile_id: "demo-student-1",
     student_name: "Aditi Verma (Demo Student)",
     mobile: "+91-98450-12345",
-    email: "student@edupathbengaluru.in",
+    email: "student@priorityacadamybengaluru.in",
     state: "Maharashtra",
     city: "Pune",
     board_12th: "CBSE",

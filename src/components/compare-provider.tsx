@@ -28,7 +28,7 @@ const CompareContext = createContext<CompareContextValue>({
   isCompared: () => false,
 });
 
-const STORAGE_KEY = "edupath_compare_colleges_v1";
+const STORAGE_KEY = "priorityacadamy_compare_colleges_v1";
 const EMPTY_ITEMS: CompareItem[] = [];
 let cachedRaw: string | null = null;
 let cachedParsed: CompareItem[] = EMPTY_ITEMS;

@@ -244,7 +244,7 @@ export function EnquiryForm({
 
   if (submittedCode) {
     const waUrl = getWhatsAppUrl(
-      `Hi EduPath Bengaluru, I submitted admission enquiry ${submittedCode} for ${preferredBranch}. Student: ${studentName}.`
+      `Hi Priority Acadamy, I submitted admission enquiry ${submittedCode} for ${preferredBranch}. Student: ${studentName}.`
     );
 
     return (
@@ -263,7 +263,7 @@ export function EnquiryForm({
             {submittedCode}
           </div>
           <p className="mx-auto mt-4 max-w-md text-xs leading-relaxed text-stone-600">
-            An EduPath Bengaluru admission counsellor will review your eligibility
+            An Priority Acadamy admission counsellor will review your eligibility
             details and reach out shortly. Note: All admissions are subject to
             college eligibility norms and seat availability.
           </p>
@@ -674,7 +674,7 @@ export function EnquiryForm({
                   required
                 />
                 <span className="text-xs leading-relaxed text-stone-700">
-                  <strong>Explicit Consent:</strong> I authorize EduPath Bengaluru
+                  <strong>Explicit Consent:</strong> I authorize Priority Acadamy
                   to collect and process my academic and contact information, and
                   to share my enquiry with verified admission counsellors and
                   relevant engineering institutions solely for admission guidance.
@@ -703,7 +703,7 @@ export function EnquiryForm({
               <Button type="button" variant="outline" asChild>
                 <a
                   href={getWhatsAppUrl(
-                    `Hello EduPath Bengaluru, I would like admission assistance for ${preferredBranch}.`
+                    `Hello Priority Acadamy, I would like admission assistance for ${preferredBranch}.`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

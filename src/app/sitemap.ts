@@ -3,7 +3,7 @@ import { getCollegesRaw } from "@/lib/data/repository";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://edupathbengaluru.vercel.app";
+    process.env.NEXT_PUBLIC_SITE_URL || "https://priorityacadamybengaluru.vercel.app";
 
   const colleges = await getCollegesRaw();
   const staticRoutes = [

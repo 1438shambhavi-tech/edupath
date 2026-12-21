@@ -14,7 +14,7 @@ export function Footer() {
               </div>
               <div>
                 <span className="font-display block text-lg font-bold text-[#fafafa]">
-                  EduPath Bengaluru
+                  Priority Acadamy
                 </span>
                 <span className="block text-[11px] text-[#a1a1aa]">
                   Engineering Admissions Guidance
@@ -168,7 +168,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-[#fb7185]" />
-                <span>admissions@edupathbengaluru.in</span>
+                <span>admissions@priorityacadamybengaluru.in</span>
               </li>
             </ul>
           </div>
@@ -176,7 +176,7 @@ export function Footer() {
 
         <div className="mt-10 border-t border-white/10 pt-6 text-center text-xs text-[#71717a] sm:text-left">
           <p>
-            © {new Date().getFullYear()} EduPath Bengaluru. All rights reserved.
+            © {new Date().getFullYear()} Priority Acadamy. All rights reserved.
           </p>
         </div>
       </div>

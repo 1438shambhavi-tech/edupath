@@ -70,7 +70,7 @@ export async function POST(request: Request) {
       transport_available: body.transport_available !== false,
       transport_details: body.transport_details || "Bengaluru bus & metro connectivity.",
       contact_phone: body.contact_phone || "+91-80-4120-1100",
-      contact_email: body.contact_email || "admissions@edupathbengaluru.in",
+      contact_email: body.contact_email || "admissions@priorityacadamybengaluru.in",
       website_url: body.website_url || "https://example.edu.in",
       management_quota_available: body.management_quota_available !== false,
       data_status: body.data_status === "verified" ? "verified" : "sample",

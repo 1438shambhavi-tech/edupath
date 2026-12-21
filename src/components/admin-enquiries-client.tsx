@@ -158,7 +158,7 @@ export function AdminEnquiriesClient({
         {filtered.map((enq) => {
           const enqNotes = followups.filter((f) => f.enquiry_id === enq.id);
           const waUrl = getWhatsAppUrl(
-            `Hello ${enq.student_name}, regarding your EduPath Bengaluru enquiry (${enq.enquiry_code}) for ${enq.preferred_branch}.`
+            `Hello ${enq.student_name}, regarding your Priority Acadamy enquiry (${enq.enquiry_code}) for ${enq.preferred_branch}.`
           );
 
           return (

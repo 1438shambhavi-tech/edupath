@@ -5,9 +5,9 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
 export const metadata: Metadata = {
-  title: "About EduPath Bengaluru",
+  title: "About Priority Acadamy",
   description:
-    "Learn how EduPath Bengaluru supports Class 12 & 2nd PUC students across India with transparent engineering admission guidance.",
+    "Learn how Priority Acadamy supports Class 12 & 2nd PUC students across India with transparent engineering admission guidance.",
 };
 
 export default function AboutPage() {
@@ -18,7 +18,7 @@ export default function AboutPage() {
           Empowering Future Engineers Across India to Navigate Bengaluru Admissions
         </h1>
         <p className="text-base leading-relaxed text-stone-600">
-          EduPath Bengaluru is a student-first education guidance platform built
+          Priority Acadamy is a student-first education guidance platform built
           for 2nd PUC and Class 12 graduates (CBSE, ISC, and State Boards) who
           aspire to study engineering in India&apos;s technology capital.
         </p>
